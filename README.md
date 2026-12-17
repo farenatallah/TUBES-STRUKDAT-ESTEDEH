@@ -4,8 +4,8 @@ Aplikasi konsol berbasis C++ untuk mengelola data pelamar kerja, daftar lowongan
 
 **Kelompok:** ESTEDEH
 - Muhammad Sheva Wardhana — 103012400393
-- Muhammad Faren Atallah Wifazura -
-- Muhammad Rafif Azka -
+- Muhammad Faren Atallah Wifazura - 103012400154
+- Muhammad Rafif Azka - 103012400194
 
 ---
 
